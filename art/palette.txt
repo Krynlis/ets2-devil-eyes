@@ -1,0 +1,20 @@
+FF0D10|01-red|Red|Rot
+FFEA38|02-fire|Fire|Feuer (Rot-Gelb)
+FF5221|03-vermilion|Vermilion|Rotorange
+FF8E12|04-orange|Orange|Orange
+FFC338|05-gold|Gold|Gold
+FFFA16|06-yellow|Yellow|Gelb
+ACFF18|07-lime|Lime|Limette
+16FF44|08-neon-green|Neon Green|Neon-Grün
+13EE98|09-emerald|Emerald|Smaragd
+14FFD9|10-turquoise|Turquoise|Türkis
+10E5FF|11-cyan|Cyan|Cyan
+8AE3FF|12-ice-blue|Ice Blue|Eisblau
+1390FF|13-azure|Azure|Azurblau
+343AFF|14-royal-blue|Royal Blue|Königsblau
+9035FF|15-violet|Violet|Violett
+CB7BFF|16-lilac|Lilac|Flieder
+FF15A7|17-pink|Pink|Pink
+FF85BC|18-rose|Rose|Rosa
+FFFFFF|19-white|White|Weiß
+FFE1B3|20-warm-white|Warm White|Warmweiß

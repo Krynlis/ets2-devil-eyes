@@ -1,0 +1,11 @@
+/build/
+__pycache__/
+*.pyc
+*.scs
+*.exe
+*.dll
+*.zip
+.vs/
+.vscode/
+.DS_Store
+Thumbs.db

@@ -1,0 +1,3 @@
+kdetxt1|100|HAPPY HAULIDAY
+kdetxt2|100|MERRY X-MAS
+kdetxt3|100|HAUL YEAH!

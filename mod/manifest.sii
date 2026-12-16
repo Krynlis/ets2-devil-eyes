@@ -1,0 +1,15 @@
+SiiNunit
+{
+# Author: Krynlis
+# Version: 1.0.0.6
+# https://github.com/sponsors/Krynlis/
+mod_package : .kde_package
+{
+    package_version: "1.0.0.6"
+    display_name: "Devil Eyes by Krynlis"
+    author: "Krynlis"
+    category[]: "tuning_parts"
+    icon: "mod_icon.jpg"
+    description_file: "mod_description.txt"
+}
+}

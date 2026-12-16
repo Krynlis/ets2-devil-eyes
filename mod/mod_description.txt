@@ -1,0 +1,9 @@
+Devil Eyes by Krynlis
+
+Fit each eye separately at a windshield nameplate position. Select matching numbers on both sides for synchronized eyes. The 20 finishes include 17 Pink and 19 White.
+
+Choose HAPPY HAULIDAY, MERRY X-MAS or HAUL YEAH! in red. Fit the same message twice for one continuous scroll across the windshield. Letters disappear behind the center gap as they travel left. Each board also works alone. Inside the cab you see only the matte back.
+
+Community test build for HaulMP. Version 1.0.0.6
+https://github.com/Krynlis/ets2-devil-eyes
+https://github.com/sponsors/Krynlis/
